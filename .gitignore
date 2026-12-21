@@ -9,6 +9,12 @@ dist-server/
 *.key
 *.p12
 *.log
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+/data/
 coverage/
 playwright-report/
 test-results/
