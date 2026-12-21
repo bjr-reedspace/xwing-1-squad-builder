@@ -2,7 +2,7 @@
 
 ## 1. Executive Summary
 
-A strictly read-only defensive security audit was conducted on the `xwing-builder` repository (`C:\Users\reedb\projects\GitHub\xwing-game\xwing-builder`).
+A strictly read-only defensive security audit was conducted on the `xwing-builder` repository.
 
 `xwing-builder` is a client-side React 19 / TypeScript / Vite / Tailwind CSS v4 Single-Page Application (SPA) served in production by Nginx (`nginx:1.27-alpine`) inside Docker containers, with zero backend, zero authentication, and 100% locally bundled static assets.
 
