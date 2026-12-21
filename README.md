@@ -20,7 +20,21 @@ A modern, browser-based First Edition X-Wing Miniatures Squad Builder (Waves 0â€
 
 ## Container Sandbox Workflow
 
-All builds, tests, API services, and web servers run inside hardened Docker containers (digest-pinned base images, non-root users, `cap_drop: [ALL]`, `no-new-privileges`, loopback port bindings, and isolated SQLite Docker volume `xwing_db_data:/data`):
+All builds, tests, API services, and web servers run inside hardened Docker containers (digest-pinned base images, non-root users, `cap_drop: [ALL]`, `no-new-privileges`, loopback port bindings, and isolated SQLite Docker volume `xwing_db_data:/data`).
+
+### Quick Start / Stop Script ([xwing.ps1](xwing.ps1))
+
+```powershell
+.\xwing.ps1 start              # Start API + Vite dev server at http://localhost:5173
+.\xwing.ps1 start -Mode prod   # Start API + Nginx prod server at http://localhost:8080
+.\xwing.ps1 start -Build       # Rebuild images before starting
+.\xwing.ps1 stop               # Stop containers (preserves SQLite database volume)
+.\xwing.ps1 status             # Check running containers
+.\xwing.ps1 logs               # Follow container logs
+.\xwing.ps1 test               # Run verify + Playwright E2E test suites
+```
+
+### Direct Docker Compose Commands
 
 ```powershell
 # Run asset checks, client + server typecheck, Vitest suite, and read-only Vite build
