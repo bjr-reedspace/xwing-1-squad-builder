@@ -1,0 +1,8 @@
+{
+  "name": "X-Wing Squad Builder Sandbox",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "/app",
+  "forwardPorts": [5173],
+  "remoteUser": "node"
+}
